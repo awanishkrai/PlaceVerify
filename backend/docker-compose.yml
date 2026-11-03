@@ -1,0 +1,52 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: placeverify_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: placeverify
+      POSTGRES_USER: placeverify_user
+      POSTGRES_PASSWORD: placeverify_secret_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U placeverify_user -d placeverify"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: placeverify_backend
+    restart: unless-stopped
+    command: >
+      sh -c "python manage.py migrate &&
+             python manage.py seed_data &&
+             gunicorn placeverify.wsgi:application --bind 0.0.0.0:8000 --workers 3 --timeout 120"
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+    environment:
+      - DEBUG=True
+      - SECRET_KEY=placeverify-dev-secret-key-change-in-production-1234567890
+      - ALLOWED_HOSTS=localhost,127.0.0.1,10.0.2.2,0.0.0.0,backend
+      - DATABASE_URL=postgres://placeverify_user:placeverify_secret_password@db:5432/placeverify
+      - LLM_PROVIDER=anthropic
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - FIREBASE_AUTH_MOCK=True
+      - SUBMISSION_THROTTLE_RATE=20/hour
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+
