@@ -1,0 +1,956 @@
+[
+  {
+    "raw_text": "Google India is hiring Software Engineering Interns (Summer 2025)! Location: Bangalore / Hyderabad. Eligibility: Pre-final year B.Tech/Dual degree students graduating in 2026 (CSE/IT/ECE). Minimum CGPA: 7.5. Stipend: 1,25,000/month + housing allowance. Deadline to apply: 2025-08-30. Apply via official Google Careers portal: https://careers.google.com/jobs/results/swe-intern-india. No application fee is ever charged by Google.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Google",
+      "role": "Software Engineering Intern",
+      "employment_type": "intern",
+      "ctc_or_stipend": "1,25,000/month",
+      "location": "Bangalore / Hyderabad",
+      "eligibility": {
+        "min_cgpa": 7.5,
+        "batches": [2026],
+        "branches": ["CSE", "IT", "ECE"]
+      },
+      "deadline": "2025-08-30T23:59:59Z",
+      "apply_link": "https://careers.google.com/jobs/results/swe-intern-india",
+      "contact_emails": ["campus-india@google.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Google India SWE Summer 2025 internship for 2026 graduating batch with 1.25L monthly stipend.",
+      "confidence": 0.98
+    },
+    "score": 95,
+    "verdict": "likely_genuine",
+    "status": "pending",
+    "reasons": [
+      "Official company careers domain verified (careers.google.com).",
+      "Explicitly emphasizes no registration fee is required.",
+      "Eligibility criteria and compensation align with institutional Google hiring programs."
+    ],
+    "advice": "Apply directly on Google Careers before the deadline with an updated resume."
+  },
+  {
+    "raw_text": "Microsoft IDC Campus Hiring 2025: Role: Software Development Engineer (Full Time). CTC: 44 LPA (Base: 16L + Stock + Joining Bonus). Batches: 2025 Graduating. Branches: All Circuit Branches (CSE, IT, ECE, EEE). Min CGPA: 7.0. Location: Bangalore, Hyderabad, Noida. Apply online: https://careers.microsoft.com/us/en/job/1654890/Software-Engineer-FullTime. Strictly no fees.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Microsoft",
+      "role": "Software Development Engineer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "44 LPA",
+      "location": "Bangalore, Hyderabad, Noida",
+      "eligibility": {
+        "min_cgpa": 7.0,
+        "batches": [2025],
+        "branches": ["CSE", "IT", "ECE", "EEE"]
+      },
+      "deadline": "2025-07-15T18:00:00Z",
+      "apply_link": "https://careers.microsoft.com/us/en/job/1654890/Software-Engineer-FullTime",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Microsoft IDC hiring 2025 batch Software Development Engineers with 44 LPA package.",
+      "confidence": 0.97
+    },
+    "score": 95,
+    "verdict": "likely_genuine",
+    "status": "verified",
+    "reasons": [
+      "Official Microsoft careers domain verified.",
+      "Standard campus package breakdown matching current season offers.",
+      "Approved by university placement cell."
+    ],
+    "advice": "Ensure strong DSA fundamentals and prepare system design basics."
+  },
+  {
+    "raw_text": "TCS National Qualifier Test (NQT) 2025 Batch Registration is now live! Candidates from B.E./B.Tech/M.E./M.Tech/MCA/M.Sc batches of 2025 are eligible. Roles: Ninja (3.36 LPA), Digital (7.0 LPA), Prime (9.0 LPA). Minimum 60% throughout academics. Register on TCS NextStep portal: https://nextstep.tcs.com. TCS does not charge any fee at any stage of recruitment.",
+    "source_type": "share",
+    "extracted": {
+      "company": "Tata Consultancy Services",
+      "role": "Ninja / Digital / Prime Software Engineer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "3.36 - 9.0 LPA",
+      "location": "Pan-India",
+      "eligibility": {
+        "min_cgpa": 6.0,
+        "batches": [2025],
+        "branches": ["CSE", "IT", "ECE", "EEE", "MECH", "CIVIL"]
+      },
+      "deadline": "2025-04-30T23:59:59Z",
+      "apply_link": "https://nextstep.tcs.com",
+      "contact_emails": ["ilp.support@tcs.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "TCS NQT registration for 2025 batch across Ninja, Digital and Prime profiles via NextStep.",
+      "confidence": 0.99
+    },
+    "score": 96,
+    "verdict": "likely_genuine",
+    "status": "verified",
+    "reasons": [
+      "Official TCS NextStep portal domain confirmed.",
+      "Standard tier-based packages (Ninja, Digital, Prime) officially authenticated.",
+      "Placement cell confirmed notification."
+    ],
+    "advice": "Complete your CT/DT reference number registration on NextStep immediately."
+  },
+  {
+    "raw_text": "Infosys Specialist Programmer and Digital Specialist Engineer off-campus hiring drive for 2025 batch. CTC: SP (9.5 LPA), DSE (6.25 LPA). Branches: All Engineering branches eligible. No active backlogs allowed. Apply directly on Infosys Career Portal: https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-HR-2025. Last date: 2025-09-10.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Infosys",
+      "role": "Specialist Programmer / Digital Specialist Engineer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "6.25 - 9.5 LPA",
+      "location": "Bangalore / Pune / Hyderabad",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "batches": [2025],
+        "branches": ["CSE", "IT", "ECE", "EE"]
+      },
+      "deadline": "2025-09-10T23:59:59Z",
+      "apply_link": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-HR-2025",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Infosys SP and DSE hiring for 2025 engineering batch with packages up to 9.5 LPA.",
+      "confidence": 0.95
+    },
+    "score": 92,
+    "verdict": "likely_genuine",
+    "status": "pending",
+    "reasons": [
+      "Official career.infosys.com domain matched.",
+      "Standard Infosys role designations and compensation tiers."
+    ],
+    "advice": "Brush up on complex data structures and dynamic programming for the SP assessment."
+  },
+  {
+    "raw_text": "Amazon India is inviting applications for Cloud Support Associate. Location: Bangalore, India. Requirements: B.Tech in CSE/IT/ECE (2024 or 2025 batch). Good knowledge of Linux, Networking, and OS. Package: 14.5 LPA. Apply at: https://www.amazon.jobs/en/jobs/2589012/cloud-support-associate. Amazon never solicits any payment from job candidates.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Amazon",
+      "role": "Cloud Support Associate",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "14.5 LPA",
+      "location": "Bangalore",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "batches": [2024, 2025],
+        "branches": ["CSE", "IT", "ECE"]
+      },
+      "deadline": "2025-06-30T18:00:00Z",
+      "apply_link": "https://www.amazon.jobs/en/jobs/2589012/cloud-support-associate",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Amazon hiring Cloud Support Associates in Bangalore with 14.5 LPA package for 2024/25 batches.",
+      "confidence": 0.96
+    },
+    "score": 94,
+    "verdict": "likely_genuine",
+    "status": "pending",
+    "reasons": [
+      "Official amazon.jobs domain authenticated.",
+      "Explicit anti-fraud disclosure included.",
+      "Role and compensation realistic for AWS support engineering."
+    ],
+    "advice": "Review TCP/IP stack, DNS resolution, and common Linux troubleshooting commands."
+  },
+  {
+    "raw_text": "Goldman Sachs Engineering Campus Hiring Program 2025: Open for B.Tech/B.E. 2025 graduates. Role: New Analyst. CTC: 24 LPA + relocation benefits. CGPA criteria: Minimum 6.5 CGPA. Aptitude test will be held on HackerRank. Registration link: https://www.goldmansachs.com/careers/students/programs/campus-hiring-program.html. Free registration.",
+    "source_type": "share",
+    "extracted": {
+      "company": "Goldman Sachs",
+      "role": "New Analyst",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "24 LPA",
+      "location": "Bangalore / Hyderabad",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "batches": [2025],
+        "branches": ["CSE", "IT", "ECE", "EEE"]
+      },
+      "deadline": "2025-08-15T23:59:59Z",
+      "apply_link": "https://www.goldmansachs.com/careers/students/programs/campus-hiring-program.html",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Goldman Sachs New Analyst campus hiring program for 2025 graduates with 24 LPA CTC.",
+      "confidence": 0.98
+    },
+    "score": 95,
+    "verdict": "likely_genuine",
+    "status": "verified",
+    "reasons": [
+      "Official goldmansachs.com domain verified.",
+      "Matches annual institutional Engineering Campus Hiring calendar."
+    ],
+    "advice": "Practice quantitative aptitude, probability, and standard leetcode medium problems."
+  },
+  {
+    "raw_text": "Qualcomm India Campus Drive 2025: Associate Engineer - Modem & Wireless. Eligibility: B.Tech/M.Tech in ECE/EEE/CSE with minimum 7.5 CGPA. Location: Hyderabad/Chennai. Compensation: 18 LPA fixed + bonuses. Deadline: 2025-07-20. Apply directly on Qualcomm Careers: https://qualcomm.com/careers/associate-engineer-wireless-2025. No fees applicable.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Qualcomm",
+      "role": "Associate Engineer - Modem & Wireless",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "18 LPA",
+      "location": "Hyderabad / Chennai",
+      "eligibility": {
+        "min_cgpa": 7.5,
+        "batches": [2025],
+        "branches": ["ECE", "EEE", "CSE"]
+      },
+      "deadline": "2025-07-20T23:59:59Z",
+      "apply_link": "https://qualcomm.com/careers/associate-engineer-wireless-2025",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Qualcomm hiring Associate Engineers in Modem & Wireless with 18 LPA package in Hyderabad.",
+      "confidence": 0.95
+    },
+    "score": 93,
+    "verdict": "likely_genuine",
+    "status": "pending",
+    "reasons": [
+      "Official qualcomm.com domain verified.",
+      "Technical role criteria and compensation align with core semiconductor industry standards."
+    ],
+    "advice": "Focus on C/C++ memory management, digital signal processing, and computer architecture."
+  },
+  {
+    "raw_text": "Adobe India Product Internship 2025: Adobe is seeking enthusiastic Software Engineering Interns for Bangalore/Noida offices. Duration: 6 months (Jan-June 2025). Monthly Stipend: INR 1,00,000. Open to B.Tech pre-final and final year students. Apply here: https://www.adobe.com/careers/internships/software-engineer-india. Deadline: 2025-10-30.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Adobe",
+      "role": "Software Engineering Intern",
+      "employment_type": "intern",
+      "ctc_or_stipend": "1,00,000/month",
+      "location": "Bangalore / Noida",
+      "eligibility": {
+        "min_cgpa": 7.0,
+        "batches": [2025, 2026],
+        "branches": ["CSE", "IT"]
+      },
+      "deadline": "2025-10-30T23:59:59Z",
+      "apply_link": "https://www.adobe.com/careers/internships/software-engineer-india",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Adobe India 6-month Software Engineering internship with 1L monthly stipend in Bangalore/Noida.",
+      "confidence": 0.97
+    },
+    "score": 94,
+    "verdict": "likely_genuine",
+    "status": "pending",
+    "reasons": [
+      "Official adobe.com domain confirmed.",
+      "Intern stipend aligns with verified Adobe campus hiring compensation."
+    ],
+    "advice": "Review system programming, data structures, and computer graphics fundamentals."
+  },
+  {
+    "raw_text": "Swiggy Associate Software Engineer Hiring (2024 & 2025 Batch). Work on hyper-scale delivery logistics and distributed systems. Location: Remote / Bangalore. CTC: 16 LPA + equity. Apply on official Swiggy Careers portal: https://careers.swiggy.com/jobs/ase-backend-2025. Drive is completely free of charge.",
+    "source_type": "share",
+    "extracted": {
+      "company": "Swiggy",
+      "role": "Associate Software Engineer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "16 LPA",
+      "location": "Bangalore",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "batches": [2024, 2025],
+        "branches": ["CSE", "IT"]
+      },
+      "deadline": "2025-08-25T18:00:00Z",
+      "apply_link": "https://careers.swiggy.com/jobs/ase-backend-2025",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Swiggy Associate Software Engineer drive for backend systems with 16 LPA package.",
+      "confidence": 0.94
+    },
+    "score": 92,
+    "verdict": "likely_genuine",
+    "status": "pending",
+    "reasons": [
+      "Official careers.swiggy.com domain matches employer record.",
+      "Transparent engineering role description with zero fees."
+    ],
+    "advice": "Study distributed caching, concurrency, and Golang/Java OOP concepts."
+  },
+  {
+    "raw_text": "Zoho Off-Campus Drive 2025: Zoho Corporation is hiring Software Developers for Chennai / Tenkasi campuses. CTC: 6 LPA - 8.5 LPA. Any graduate or engineering student (2024/2025 batch) with strong coding and problem-solving skills can apply. No minimum CGPA barrier. Direct application portal: https://www.zoho.com/careers/software-developer.html.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Zoho",
+      "role": "Software Developer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "6 - 8.5 LPA",
+      "location": "Chennai / Tenkasi",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [2024, 2025],
+        "branches": []
+      },
+      "deadline": "2025-09-01T23:59:59Z",
+      "apply_link": "https://www.zoho.com/careers/software-developer.html",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Zoho hiring Software Developers for Chennai and Tenkasi campuses with 6-8.5 LPA CTC.",
+      "confidence": 0.96
+    },
+    "score": 93,
+    "verdict": "likely_genuine",
+    "status": "verified",
+    "reasons": [
+      "Official zoho.com career domain confirmed.",
+      "Aligns with Zoho's trademark skill-over-degree recruitment process."
+    ],
+    "advice": "Practice writing clean, memory-efficient code without relying on built-in library functions."
+  },
+  {
+    "raw_text": "URGENT AMAZON WORK FROM HOME RECRUITMENT! Amazon India is offering Part-Time and Full-Time Data Entry and Support jobs. Earn Rs 45,000 per month from home! No interview needed. You will receive a brand new MacBook. A refundable security deposit and registration fee of Rs 499 is required for laptop courier dispatch. Last 2 hours to register! Fill Google Form and pay: https://bit.ly/amazon-laptop-reg or contact hr.amazon.recruitment2025@gmail.com on WhatsApp.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Amazon",
+      "role": "Data Entry & Remote Support",
+      "employment_type": "both",
+      "ctc_or_stipend": "45,000/month",
+      "location": "Remote",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "https://bit.ly/amazon-laptop-reg",
+      "contact_emails": ["hr.amazon.recruitment2025@gmail.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": true,
+      "summary": "Fake Amazon work from home notice asking for Rs 499 refundable security deposit with free-mail recruiter.",
+      "confidence": 0.99
+    },
+    "score": 10,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Asks for registration fee / laptop security deposit (Rs 499). Amazon never charges candidates.",
+      "Recruiter uses free public email (@gmail.com) while claiming to represent Amazon.",
+      "Uses URL shortener (bit.ly) obscuring destination domain.",
+      "Uses high-pressure psychological urgency ('Last 2 hours to register!')."
+    ],
+    "advice": "DO NOT PAY ANY MONEY. Report this fraudulent message immediately to your campus authorities."
+  },
+  {
+    "raw_text": "CONGRATULATIONS! You have been shortlisted for TCS Direct Appointment as Systems Engineer! Package: 7.2 LPA. Immediate Joining! Limited seats available! Due to high applicant volume, you must pay Rs 1,499 as mandatory background verification processing charge before 4 PM today. Visit: http://tcs-national-jobs.in/pay-fees and send payment screenshot to tcs.careers.desk@yahoo.com.",
+    "source_type": "share",
+    "extracted": {
+      "company": "Tata Consultancy Services",
+      "role": "Systems Engineer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "7.2 LPA",
+      "location": "Bangalore",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "http://tcs-national-jobs.in/pay-fees",
+      "contact_emails": ["tcs.careers.desk@yahoo.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": true,
+      "summary": "Fraudulent TCS offer demanding Rs 1,499 background verification fee via spoofed domain.",
+      "confidence": 0.99
+    },
+    "score": 8,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Demands Rs 1,499 fee for background verification. TCS never charges any fee.",
+      "Spoofed / Typosquatted domain detected: tcs-national-jobs.in (Official is tcs.com).",
+      "Recruiter contact is an unauthorized public Yahoo mailbox (tcs.careers.desk@yahoo.com).",
+      "Spot offer without standard NQT test process is an established scam pattern."
+    ],
+    "advice": "Do not pay. Check your official status only on nextstep.tcs.com."
+  },
+  {
+    "raw_text": "GOOGLE DATA ANNOTATION FRESHER DRIVE! Earn Rs 60,000 per day working only 2 hours. 100% Guaranteed selection! Limited 5 slots left! Instant offer letter provided on spot. Nominal registration charge of Rs 999 applicable for server access pass. Register here: https://tinyurl.com/google-instant-job or email google.jobs.asia@outlook.com.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Google",
+      "role": "Data Annotation Specialist",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "60,000 per day",
+      "location": "Work from Home",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "https://tinyurl.com/google-instant-job",
+      "contact_emails": ["google.jobs.asia@outlook.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": true,
+      "summary": "Absurd Google scam promising 60,000/day with 999 registration fee and outlook.com email.",
+      "confidence": 0.99
+    },
+    "score": 5,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Unrealistically inflated compensation (Rs 60,000/day) impossible for entry-level roles.",
+      "Demands Rs 999 server access registration fee.",
+      "Free public Outlook email address used in place of google.com.",
+      "Hidden URL shortener (tinyurl.com) hides malicious phishing portal."
+    ],
+    "advice": "Total scam. Block sender and delete this message immediately."
+  },
+  {
+    "raw_text": "Infosys Human Resources: We have selected your resume for Software Engineer Trainee. Stipend during training: 40k/month. To confirm your joining slot, candidate must purchase compulsory Medical Fitness Kit & ID badge for Rs 2,500 by today 5:00 PM. Payment link: http://infosys-careers-portal.xyz/pay. Contact HR: infy.hr.coordinator@gmail.com.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Infosys",
+      "role": "Software Engineer Trainee",
+      "employment_type": "intern",
+      "ctc_or_stipend": "40k/month",
+      "location": "Mysore",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "http://infosys-careers-portal.xyz/pay",
+      "contact_emails": ["infy.hr.coordinator@gmail.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": true,
+      "summary": "Fake Infosys letter demanding Rs 2,500 for medical fitness kit on phishing domain .xyz.",
+      "confidence": 0.98
+    },
+    "score": 7,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Asks for payment of Rs 2,500 for onboarding kit / medical test.",
+      "Phishing domain (infosys-careers-portal.xyz) imitating Infosys.",
+      "Recruiter contact is an unauthorized Gmail address.",
+      "Urgency tactic: today 5:00 PM deadline."
+    ],
+    "advice": "Do not transfer money. Real recruiters will never charge candidates for onboarding."
+  },
+  {
+    "raw_text": "Reliance Jio 5G Telecom Engineer Hiring! Direct joining without examination. Salary: 35,000/month + Free 5G Phone. Refundable laptop deposit of Rs 3,000 required before dispatch. Send payment via UPI to jiohr@upi and message proof on WhatsApp: https://wa.me/919999988888. Last date: Today!",
+    "source_type": "share",
+    "extracted": {
+      "company": "Jio",
+      "role": "5G Telecom Engineer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "35,000/month",
+      "location": "Pan-India",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "https://wa.me/919999988888",
+      "contact_emails": [],
+      "contact_phones": ["+919999988888"],
+      "registration_fee_mentioned": true,
+      "summary": "Reliance Jio scam demanding Rs 3,000 refundable laptop deposit via direct WhatsApp UPI.",
+      "confidence": 0.98
+    },
+    "score": 12,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Demands Rs 3,000 refundable laptop deposit.",
+      "Unverified WhatsApp chat application method (wa.me).",
+      "Direct job appointment without testing or interview."
+    ],
+    "advice": "Do not send UPI payments. Authentic Jio recruitment occurs exclusively on jio.com/careers."
+  },
+  {
+    "raw_text": "Flipkart Customer Support Executive Opening: Work From Home. 28,000/month + Laptop provided. Hurry up! Only 10 seats left! Processing and document verification charge of Rs 750 must be transferred immediately to confirm interview schedule. Apply via: http://cutt.ly/flipkart-wfhr or email flipkart.onboarding.team@gmail.com.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Flipkart",
+      "role": "Customer Support Executive",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "28,000/month",
+      "location": "Work From Home",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "http://cutt.ly/flipkart-wfhr",
+      "contact_emails": ["flipkart.onboarding.team@gmail.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": true,
+      "summary": "Flipkart remote job scam asking Rs 750 document verification charge through cutt.ly link.",
+      "confidence": 0.99
+    },
+    "score": 9,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Demands Rs 750 document verification fee.",
+      "Recruiter email is a personal Gmail account claiming Flipkart affiliation.",
+      "Obfuscated application link via cutt.ly redirector."
+    ],
+    "advice": "Do not pay. Real companies never ask candidates to pay for document checks."
+  },
+  {
+    "raw_text": "Wipro Elite National Talent Hunt Direct Selection! Guaranteed Selection for all registered candidates. Training fee of Rs 4,500 for 15-day pre-employment bootcamp required. 100% placement assurance with 6.5 LPA offer letter on day 1. Apply now: http://wipro-jobs-portal.site/register before slots close.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Wipro",
+      "role": "Project Engineer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "6.5 LPA",
+      "location": "Bangalore",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "http://wipro-jobs-portal.site/register",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": true,
+      "summary": "Wipro scam charging Rs 4,500 training fee for guaranteed placement via phishing domain .site.",
+      "confidence": 0.99
+    },
+    "score": 8,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Requires Rs 4,500 training fee for guaranteed selection.",
+      "Suspicious untrusted domain: wipro-jobs-portal.site (Official is wipro.com).",
+      "'Guaranteed placement with day 1 offer' is a classic predatory scam indicator."
+    ],
+    "advice": "Do not register or pay. Wipro campus drives are 100% free of cost on wipro.com."
+  },
+  {
+    "raw_text": "Microsoft Technical Support Agent: Freshers wanted! No degree required! Unbelievable starting package: 60 LPA! Immediate spot offers! Apply online at: https://msft-careers-online.xyz/register. Only 20 slots remaining! Hurry up!",
+    "source_type": "share",
+    "extracted": {
+      "company": "Microsoft",
+      "role": "Technical Support Agent",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "60 LPA",
+      "location": "Remote",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "https://msft-careers-online.xyz/register",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Absurd Microsoft scam advertising 60 LPA for freshers without a degree on spoofed domain.",
+      "confidence": 0.97
+    },
+    "score": 18,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Unrealistically inflated compensation (60 LPA) for support freshers with no degree.",
+      "Typosquatting/spoofed domain: msft-careers-online.xyz (Official is microsoft.com).",
+      "Urgency and artificial scarcity language ('Only 20 slots remaining!')."
+    ],
+    "advice": "Never enter credentials or personal data into untrusted domains like .xyz."
+  },
+  {
+    "raw_text": "Accenture On-Campus Special Drive 2025: Spot offer for Associate Software Engineer. Candidate must pay Rs 1,200 non-refundable exam portal assessment fee to activate login credentials. Offer expires today at 6 PM! Pay here: http://is.gd/accenture_exam_fee.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Accenture",
+      "role": "Associate Software Engineer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "4.5 LPA",
+      "location": "Hyderabad",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "http://is.gd/accenture_exam_fee",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": true,
+      "summary": "Accenture scam asking for Rs 1,200 assessment fee through URL shortener is.gd.",
+      "confidence": 0.99
+    },
+    "score": 7,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Asks for non-refundable exam portal fee of Rs 1,200.",
+      "Uses URL shortener (is.gd) to hide destination payment page.",
+      "Accenture explicitly states it never charges test fees."
+    ],
+    "advice": "Do not pay. Real Accenture assessments on Superset or Wheebox are completely free."
+  },
+  {
+    "raw_text": "Deloitte USI Analyst Trainee: Exclusive hiring. CTC: 8 LPA. Registration fee: Rs 2,000 for identity badge and orientation package. Send payment screenshot to deloitte_campus_hiring@outlook.com to receive interview schedule. Limited registrations accepted.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Deloitte",
+      "role": "Analyst Trainee",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "8 LPA",
+      "location": "Hyderabad / Gurgaon",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": null,
+      "contact_emails": ["deloitte_campus_hiring@outlook.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": true,
+      "summary": "Deloitte scam demanding Rs 2,000 for orientation package with free-mail Outlook address.",
+      "confidence": 0.99
+    },
+    "score": 9,
+    "verdict": "likely_scam",
+    "status": "scam",
+    "reasons": [
+      "Demands Rs 2,000 registration fee for onboarding/badge.",
+      "Recruiter email is on public Outlook service instead of deloitte.com.",
+      "No official application link provided."
+    ],
+    "advice": "Fraud alert. Deloitte conducts recruitment only through college T&P cells or deloitte.com."
+  },
+  {
+    "raw_text": "Nexlify AI (Stealth AI Startup) is hiring Machine Learning Interns. Stipend: Rs 15,000/month. Duration: 3 months. Remote. Tech stack: PyTorch, FastAPI, Vector DBs. Open to 2025/2026 batch. Apply via Google Form: https://forms.gle/nexlify-ai-intern-2025. Contact: founders@nexlify.io. No fees.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Nexlify AI",
+      "role": "Machine Learning Intern",
+      "employment_type": "intern",
+      "ctc_or_stipend": "15,000/month",
+      "location": "Remote",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [2025, 2026],
+        "branches": ["CSE", "IT"]
+      },
+      "deadline": "2025-09-30T23:59:59Z",
+      "apply_link": "https://forms.gle/nexlify-ai-intern-2025",
+      "contact_emails": ["founders@nexlify.io"],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Early-stage AI startup hiring remote ML interns via Google Form with 15k monthly stipend.",
+      "confidence": 0.88
+    },
+    "score": 68,
+    "verdict": "unverified",
+    "status": "pending",
+    "reasons": [
+      "Startup entity is not listed among recognized institutional corporate recruiters.",
+      "Application link uses Google Forms rather than an established enterprise ATS.",
+      "No fees demanded; role details appear technically coherent."
+    ],
+    "advice": "Inspect the startup's LinkedIn profile and verify founder identities before applying."
+  },
+  {
+    "raw_text": "CodeMatrix Solutions hiring Junior Web Developer: HTML, CSS, JavaScript, React. Fresher or 0-1 year experience. Location: Pune (Onsite). Salary: 3.5 LPA. Send your resume to codematrix.careers@gmail.com with portfolio link. Free walk-in interview on Saturday.",
+    "source_type": "share",
+    "extracted": {
+      "company": "CodeMatrix Solutions",
+      "role": "Junior Web Developer",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "3.5 LPA",
+      "location": "Pune",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": "2025-08-16T10:00:00Z",
+      "apply_link": null,
+      "contact_emails": ["codematrix.careers@gmail.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Small agency in Pune hiring Junior Web Developers with 3.5 LPA using Gmail recruiter contact.",
+      "confidence": 0.85
+    },
+    "score": 60,
+    "verdict": "unverified",
+    "status": "pending",
+    "reasons": [
+      "Recruiter uses free Gmail address rather than a dedicated corporate domain.",
+      "Small boutique company without verified institutional placement history.",
+      "Compensation is modest and no fees are requested."
+    ],
+    "advice": "Confirm physical office location in Pune before attending any in-person interview."
+  },
+  {
+    "raw_text": "Pooled Off-Campus Drive: FinTech Solutions hiring Graduate Engineer Trainee (GET). Open to 2025 passing out batch. Salary: 5 LPA. Apply through Unstop portal: https://unstop.com/jobs/fintech-get-hiring-2025. Last date to register is 25th August 2025.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "FinTech Solutions",
+      "role": "Graduate Engineer Trainee",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "5 LPA",
+      "location": "Mumbai",
+      "eligibility": {
+        "min_cgpa": 6.0,
+        "batches": [2025],
+        "branches": []
+      },
+      "deadline": "2025-08-25T23:59:59Z",
+      "apply_link": "https://unstop.com/jobs/fintech-get-hiring-2025",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Pooled drive for Graduate Engineer Trainees via Unstop platform with 5 LPA package.",
+      "confidence": 0.90
+    },
+    "score": 72,
+    "verdict": "unverified",
+    "status": "pending",
+    "reasons": [
+      "Drive hosted on respected third-party recruitment platform (Unstop).",
+      "Generic company name makes direct verification challenging.",
+      "No financial red flags or fees detected."
+    ],
+    "advice": "Apply via Unstop and verify the exact legal entity name during the online assessment."
+  },
+  {
+    "raw_text": "LearnSphere EdTech is hiring Business Development Associates (BDA). CTC: 8 LPA (3 LPA Fixed + 5 LPA Performance Incentives). Immediate joining! Limited slots available! Candidates must possess strong English communication skills. Register on: https://learnsphere.in/careers/bda-2025. No test fee.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "LearnSphere",
+      "role": "Business Development Associate",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "8 LPA (3L Fixed + 5L Variable)",
+      "location": "Gurgaon",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "https://learnsphere.in/careers/bda-2025",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "EdTech sales hiring with heavy variable compensation structure (3L fixed + 5L incentives).",
+      "confidence": 0.89
+    },
+    "score": 55,
+    "verdict": "suspicious",
+    "status": "pending",
+    "reasons": [
+      "Heavily skewed variable CTC structure (more than 60% contingent on sales targets).",
+      "Uses high-pressure marketing recruitment language ('Immediate joining! Limited slots!').",
+      "Company domain lacks established institutional placement credentials."
+    ],
+    "advice": "Clarify the fixed versus variable pay ratio and work expectations before signing any contract."
+  },
+  {
+    "raw_text": "PayFlow Labs: Python Backend Intern wanted. Duration: 2 months. Performance-based stipend upon successful code review (up to 10k). Send GitHub profile and code samples to payflow.hr@yahoo.com.",
+    "source_type": "share",
+    "extracted": {
+      "company": "PayFlow Labs",
+      "role": "Python Backend Intern",
+      "employment_type": "intern",
+      "ctc_or_stipend": "Performance based up to 10k",
+      "location": "Remote",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": null,
+      "contact_emails": ["payflow.hr@yahoo.com"],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Uncertain remote Python internship with performance-contingent stipend and Yahoo email.",
+      "confidence": 0.84
+    },
+    "score": 45,
+    "verdict": "suspicious",
+    "status": "pending",
+    "reasons": [
+      "Recruiter uses public Yahoo email for official technical hiring.",
+      "Compensation is contingent on undefined 'performance reviews' (risk of unpaid labor).",
+      "No corporate website or verification details provided."
+    ],
+    "advice": "Insist on a formal offer letter with guaranteed base stipend before submitting code."
+  },
+  {
+    "raw_text": "QuantPulse Technologies hiring Data Science Analyst. Location: Hyderabad. Package: 10 LPA. Skills: Python, SQL, Tableau, Pandas. 2024 and 2025 batch graduates. Interested candidates can view full requirements on LinkedIn: https://www.linkedin.com/jobs/view/quantpulse-data-science-2025. No fee required.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "QuantPulse Technologies",
+      "role": "Data Science Analyst",
+      "employment_type": "full_time",
+      "ctc_or_stipend": "10 LPA",
+      "location": "Hyderabad",
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "batches": [2024, 2025],
+        "branches": ["CSE", "IT", "ECE"]
+      },
+      "deadline": "2025-08-31T23:59:59Z",
+      "apply_link": "https://www.linkedin.com/jobs/view/quantpulse-data-science-2025",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Data Science opening advertised via LinkedIn with 10 LPA package for 2024/25 batches.",
+      "confidence": 0.91
+    },
+    "score": 75,
+    "verdict": "unverified",
+    "status": "pending",
+    "reasons": [
+      "Application posted on trusted LinkedIn professional network.",
+      "Boutique financial technology firm not yet present in college placement registry."
+    ],
+    "advice": "Review company background on LinkedIn and glassdoor reviews from current employees."
+  },
+  {
+    "raw_text": "CyberShield InfoSec: Cybersecurity Trainee. Learn ethical hacking and VAPT. Candidate will undergo 1 month training. Note: A refundable certification exam voucher of Rs 1,500 is provided once candidate completes probation. Apply at: https://cybershield.in/apply.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "CyberShield InfoSec",
+      "role": "Cybersecurity Trainee",
+      "employment_type": "intern",
+      "ctc_or_stipend": "Unspecified",
+      "location": "Noida",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "https://cybershield.in/apply",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": true,
+      "summary": "Cybersecurity training role mentioning refundable Rs 1,500 certification voucher.",
+      "confidence": 0.87
+    },
+    "score": 32,
+    "verdict": "likely_scam",
+    "status": "pending",
+    "reasons": [
+      "Mentions fee-like upfront expense / refundable certification cost.",
+      "Training disguised as employment is a common predatory student trap."
+    ],
+    "advice": "Avoid programs that require students to fund their own training or certification vouchers."
+  },
+  {
+    "raw_text": "CloudScale Systems: DevOps Trainee Program. 6 months initial internship (unpaid during initial 45-day evaluation phase, then 20,000/month stipend if approved). Location: Remote. Technologies: Docker, Kubernetes, AWS. Apply at https://cloudscale.dev/trainee.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "CloudScale Systems",
+      "role": "DevOps Trainee",
+      "employment_type": "intern",
+      "ctc_or_stipend": "Unpaid first 45 days, then 20k/month",
+      "location": "Remote",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": null,
+      "apply_link": "https://cloudscale.dev/trainee",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "DevOps internship featuring initial 45-day unpaid probationary evaluation phase.",
+      "confidence": 0.88
+    },
+    "score": 48,
+    "verdict": "suspicious",
+    "status": "pending",
+    "reasons": [
+      "Features an unpaid 45-day probationary period which violates fair internship principles.",
+      "Risk of free student labor exploitation without guaranteed employment."
+    ],
+    "advice": "Prioritize paid internships with defined deliverables and stipend agreements."
+  },
+  {
+    "raw_text": "AppInnovate: Flutter Mobile App Developer. Build consumer mobile apps. Assessment coding test link on HackerRank: https://hr.gs/appinnovate-flutter-test. Join our student WhatsApp group for instructions: https://chat.whatsapp.com/invite/AppInnovateDevs.",
+    "source_type": "share",
+    "extracted": {
+      "company": "AppInnovate",
+      "role": "Flutter Mobile App Developer",
+      "employment_type": "intern",
+      "ctc_or_stipend": "20,000/month",
+      "location": "Remote",
+      "eligibility": {
+        "min_cgpa": null,
+        "batches": [],
+        "branches": []
+      },
+      "deadline": "2025-08-20T23:59:59Z",
+      "apply_link": "https://hr.gs/appinnovate-flutter-test",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Mobile app internship using HackerRank test link and WhatsApp group for coordination.",
+      "confidence": 0.86
+    },
+    "score": 62,
+    "verdict": "unverified",
+    "status": "pending",
+    "reasons": [
+      "Coding evaluation is hosted on standard HackerRank challenge infrastructure.",
+      "Use of public WhatsApp group link introduces potential spam/phishing exposure."
+    ],
+    "advice": "Take the test on HackerRank, but exercise caution sharing phone numbers in the group."
+  },
+  {
+    "raw_text": "Aura Automation: Embedded Systems and Firmware Intern. Knowledge of STM32, Embedded C, and SPI/I2C required. Package: 18,000/month stipend. Bangalore onsite. Short 24-hour application window! Apply before tomorrow 5 PM: https://aura-automation.co.in/careers.html.",
+    "source_type": "paste",
+    "extracted": {
+      "company": "Aura Automation",
+      "role": "Embedded Systems and Firmware Intern",
+      "employment_type": "intern",
+      "ctc_or_stipend": "18,000/month",
+      "location": "Bangalore",
+      "eligibility": {
+        "min_cgpa": 7.0,
+        "batches": [2025, 2026],
+        "branches": ["ECE", "EEE"]
+      },
+      "deadline": "2025-08-14T17:00:00Z",
+      "apply_link": "https://aura-automation.co.in/careers.html",
+      "contact_emails": [],
+      "contact_phones": [],
+      "registration_fee_mentioned": false,
+      "summary": "Firmware internship with 18k stipend and 24-hour short application deadline in Bangalore.",
+      "confidence": 0.89
+    },
+    "score": 64,
+    "verdict": "unverified",
+    "status": "pending",
+    "reasons": [
+      "Specialized embedded engineering skills requirement appears authentic.",
+      "Short deadline creates urgency, but compensation is realistic and no fees are involved."
+    ],
+    "advice": "Review the company's hardware portfolio and LinkedIn employee list before applying."
+  }
+]
+

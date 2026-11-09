@@ -1,0 +1,203 @@
+[
+  {
+    "name": "Tata Consultancy Services",
+    "official_domains": ["tcs.com", "nextstep.tcs.com", "tcsion.com"],
+    "aliases": ["TCS", "Tata Consultancy"]
+  },
+  {
+    "name": "Infosys",
+    "official_domains": ["infosys.com", "career.infosys.com", "infy.com"],
+    "aliases": ["Infy", "Infosys Limited"]
+  },
+  {
+    "name": "Wipro",
+    "official_domains": ["wipro.com", "careers.wipro.com"],
+    "aliases": ["Wipro Limited", "Wipro Technologies"]
+  },
+  {
+    "name": "HCL Technologies",
+    "official_domains": ["hcltech.com", "hcl.com"],
+    "aliases": ["HCL", "HCLTech"]
+  },
+  {
+    "name": "Tech Mahindra",
+    "official_domains": ["techmahindra.com", "careers.techmahindra.com"],
+    "aliases": ["TechM"]
+  },
+  {
+    "name": "Cognizant",
+    "official_domains": ["cognizant.com", "careers.cognizant.com"],
+    "aliases": ["CTS", "Cognizant Technology Solutions"]
+  },
+  {
+    "name": "Accenture",
+    "official_domains": ["accenture.com", "indiacampus.accenture.com"],
+    "aliases": ["Accenture India"]
+  },
+  {
+    "name": "Capgemini",
+    "official_domains": ["capgemini.com"],
+    "aliases": ["Capgemini India"]
+  },
+  {
+    "name": "LTIMindtree",
+    "official_domains": ["ltimindtree.com", "lntinfotech.com", "mindtree.com"],
+    "aliases": ["LTI", "Mindtree", "L&T Infotech"]
+  },
+  {
+    "name": "Microsoft",
+    "official_domains": ["microsoft.com", "careers.microsoft.com"],
+    "aliases": ["MSFT", "Microsoft India", "IDC"]
+  },
+  {
+    "name": "Google",
+    "official_domains": ["google.com", "careers.google.com"],
+    "aliases": ["Alphabet", "Google India"]
+  },
+  {
+    "name": "Amazon",
+    "official_domains": ["amazon.com", "amazon.jobs", "amazon.in"],
+    "aliases": ["Amazon India", "AWS"]
+  },
+  {
+    "name": "Flipkart",
+    "official_domains": ["flipkart.com", "flipkartcareers.com"],
+    "aliases": ["Flipkart India"]
+  },
+  {
+    "name": "Oracle",
+    "official_domains": ["oracle.com", "careers.oracle.com"],
+    "aliases": ["Oracle India", "OFSS"]
+  },
+  {
+    "name": "Cisco",
+    "official_domains": ["cisco.com", "jobs.cisco.com"],
+    "aliases": ["Cisco Systems"]
+  },
+  {
+    "name": "Deloitte",
+    "official_domains": ["deloitte.com", "jobs2.deloitte.com"],
+    "aliases": ["Deloitte India", "Deloitte USI"]
+  },
+  {
+    "name": "PwC",
+    "official_domains": ["pwc.com", "pwc.in"],
+    "aliases": ["PricewaterhouseCoopers", "PwC India"]
+  },
+  {
+    "name": "EY",
+    "official_domains": ["ey.com", "careers.ey.com"],
+    "aliases": ["Ernst & Young", "EY India", "EY GDS"]
+  },
+  {
+    "name": "KPMG",
+    "official_domains": ["kpmg.com", "kpmg.in"],
+    "aliases": ["KPMG India"]
+  },
+  {
+    "name": "Goldman Sachs",
+    "official_domains": ["goldmansachs.com", "gs.com"],
+    "aliases": ["GS", "Goldman Sachs Services"]
+  },
+  {
+    "name": "Morgan Stanley",
+    "official_domains": ["morganstanley.com"],
+    "aliases": ["MS"]
+  },
+  {
+    "name": "JPMorgan Chase",
+    "official_domains": ["jpmorgan.com", "jpmorganchase.com", "careers.jpmorgan.com"],
+    "aliases": ["JPMC", "JP Morgan"]
+  },
+  {
+    "name": "Samsung",
+    "official_domains": ["samsung.com", "research.samsung.com"],
+    "aliases": ["Samsung R&D", "SRI-B", "SRI-N"]
+  },
+  {
+    "name": "Qualcomm",
+    "official_domains": ["qualcomm.com"],
+    "aliases": ["Qualcomm India"]
+  },
+  {
+    "name": "Intel",
+    "official_domains": ["intel.com", "jobs.intel.com"],
+    "aliases": ["Intel India"]
+  },
+  {
+    "name": "IBM",
+    "official_domains": ["ibm.com", "careers.ibm.com"],
+    "aliases": ["IBM India", "Big Blue"]
+  },
+  {
+    "name": "Adobe",
+    "official_domains": ["adobe.com"],
+    "aliases": ["Adobe Systems", "Adobe India"]
+  },
+  {
+    "name": "Salesforce",
+    "official_domains": ["salesforce.com"],
+    "aliases": ["SFDC"]
+  },
+  {
+    "name": "Uber",
+    "official_domains": ["uber.com", "careers.uber.com"],
+    "aliases": ["Uber India"]
+  },
+  {
+    "name": "Swiggy",
+    "official_domains": ["swiggy.com", "careers.swiggy.com"],
+    "aliases": ["Bundl Technologies"]
+  },
+  {
+    "name": "Zomato",
+    "official_domains": ["zomato.com"],
+    "aliases": ["Eternal", "Blinkit"]
+  },
+  {
+    "name": "Paytm",
+    "official_domains": ["paytm.com", "one97.com"],
+    "aliases": ["One97 Communications"]
+  },
+  {
+    "name": "PhonePe",
+    "official_domains": ["phonepe.com"],
+    "aliases": ["PhonePe India"]
+  },
+  {
+    "name": "Razorpay",
+    "official_domains": ["razorpay.com"],
+    "aliases": ["Razorpay Software"]
+  },
+  {
+    "name": "Cred",
+    "official_domains": ["cred.club"],
+    "aliases": ["CRED", "Dreamplug Technologies"]
+  },
+  {
+    "name": "Jio",
+    "official_domains": ["jio.com", "ril.com"],
+    "aliases": ["Reliance Jio", "Reliance Industries"]
+  },
+  {
+    "name": "Airtel",
+    "official_domains": ["airtel.com", "airtel.in"],
+    "aliases": ["Bharti Airtel"]
+  },
+  {
+    "name": "Zoho",
+    "official_domains": ["zoho.com", "zohocorp.com"],
+    "aliases": ["Zoho Corporation"]
+  },
+  {
+    "name": "Freshworks",
+    "official_domains": ["freshworks.com"],
+    "aliases": ["Freshdesk"]
+  },
+  {
+    "name": "Atlassian",
+    "official_domains": ["atlassian.com"],
+    "aliases": ["Atlassian India"]
+  }
+]
+
