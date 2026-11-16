@@ -1,0 +1,14 @@
+## PlaceVerify Android Local Configuration Example
+## Copy this file to 'local.properties' and set your machine-specific paths and secrets.
+
+# Android SDK Location (example Windows / macOS / Linux paths)
+# sdk.dir=C\:\\Users\\Username\\AppData\\Local\\Android\\Sdk
+# sdk.dir=/Users/username/Library/Android/sdk
+# sdk.dir=/home/username/Android/Sdk
+
+# Optional: Override Backend Base URL (default is http://10.0.2.2:8000/api/v1/ for Android Emulator)
+# placeverify.base_url=http://10.0.2.2:8000/api/v1/
+
+# Optional: Google Sign-In Web Client ID (from Firebase Console -> Authentication -> Sign-in method -> Google)
+# placeverify.google_web_client_id=your-google-web-client-id.apps.googleusercontent.com
+

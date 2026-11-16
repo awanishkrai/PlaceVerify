@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">PlaceVerify</string>
+    <string name="channel_alerts_name">Placement Alerts</string>
+    <string name="channel_reminders_name">Deadline Reminders</string>
+
+    <!-- Feature 2: Report as scam / Confirm genuine -->
+    <string name="action_confirm_genuine">Confirm this is genuine</string>
+    <string name="action_confirmed">Confirmed</string>
+    <string name="action_report_scam">Report as scam</string>
+    <string name="action_reported">Reported</string>
+    <string name="action_report">Report</string>
+    <string name="cd_post_more_options">More post options</string>
+    <string name="dialog_report_title">Report as scam?</string>
+    <string name="dialog_report_message">Flagging this notice alerts placement-cell moderators to review it for fraud or phishing. You can change your vote later if needed.</string>
+    <string name="dialog_report_confirm">Report scam</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="snackbar_reported_scam">Reported as scam. Thank you for alerting the campus.</string>
+    <string name="snackbar_confirmed_genuine">Confirmed as genuine. Thank you for verifying!</string>
+    <string name="snackbar_already_voted">You have already voted on this drive.</string>
+
+    <!-- Feature 1: Spot a Scam Tips -->
+    <string name="scam_tips_title">Spot a Scam</string>
+    <string name="scam_tips_subtitle">7 quick checks before trusting any forwarded campus placement or internship message.</string>
+    <string name="link_how_to_spot_scams">How to spot scams</string>
+    <string name="cd_scam_tips_button">Open scam spotting tips</string>
+    <string name="scam_tips_example_prefix">Example:</string>
+
+    <string name="tip_1_title">1. Real companies never ask for money</string>
+    <string name="tip_1_desc">Legitimate campus recruiters never charge registration, aptitude test, laptop security deposit, or mandatory training fees.</string>
+    <string name="tip_1_example">“Pay ₹999 refundable security deposit to confirm your TCS interview slot.”</string>
+
+    <string name="tip_2_title">2. Check the email domain</string>
+    <string name="tip_2_desc">Be wary when someone claiming to hire for a major company contacts you from a free Gmail, Yahoo, or Outlook address.</string>
+    <string name="tip_2_example">“hr.infosys.recruitment@gmail.com” instead of “@infosys.com”.</string>
+
+    <string name="tip_3_title">3. Check the website spelling</string>
+    <string name="tip_3_desc">Scammers create look-alike or typosquatted domains with subtle extra words, hyphens, or swapped letters.</string>
+    <string name="tip_3_example">“https://tcs-campus-hiring.in” or “https://g00gle-careers.com”.</string>
+
+    <string name="tip_4_title">4. Beware of shortened links</string>
+    <string name="tip_4_desc">URL shorteners hide the real destination website, making it easy to mask phishing pages or sketchy Google Forms.</string>
+    <string name="tip_4_example">“Apply immediately via bit.ly/campus-job-2025”.</string>
+
+    <string name="tip_5_title">5. Be suspicious of urgency</string>
+    <string name="tip_5_desc">High-pressure countdowns like “apply in 2 hours” or “last 5 seats” are used to stop you from verifying with your placement cell.</string>
+    <string name="tip_5_example">“URGENT: Portal closes in 90 minutes. Register &amp; pay now!”</string>
+
+    <string name="tip_6_title">6. Unrealistic pay &amp; “no interview needed”</string>
+    <string name="tip_6_desc">Massive salaries for freshers or guaranteed offer letters without a technical assessment or HR interview are major red flags.</string>
+    <string name="tip_6_example">“Direct joining ₹18 LPA work-from-home, zero interview rounds.”</string>
+
+    <string name="tip_7_title">7. Never share Aadhaar, PAN, bank or OTP early</string>
+    <string name="tip_7_desc">Government IDs, bank account numbers, and OTPs are only collected during verified onboarding — never in an initial screening form.</string>
+    <string name="tip_7_example">“Upload Aadhaar + PAN + bank passbook photo to unlock test link.”</string>
+
+    <!-- Feature 4: Application Tracker -->
+    <string name="nav_feed">Feed</string>
+    <string name="nav_tracker">Tracker</string>
+    <string name="tracker_title">Application Tracker</string>
+    <string name="tracker_chip_all">All</string>
+    <string name="tracker_empty_all">No tracked drives yet. Bookmark a drive or set its status on the detail screen.</string>
+    <string name="tracker_empty_filtered">No applications with this status yet.</string>
+    <string name="tracker_retry">Retry</string>
+    <string name="tracker_pending_sync">Pending sync</string>
+    <string name="tracker_section_title">Application Tracker</string>
+    <string name="tracker_note_label">Personal note (optional, max 500 chars)</string>
+    <string name="tracker_save_status">Save Status</string>
+    <string name="tracker_remove">Remove</string>
+    <string name="tracker_status_saved">Saved in application tracker.</string>
+    <string name="tracker_status_removed">Removed from application tracker.</string>
+
+    <!-- Feature 3: Verified Drive Push Alerts -->
+    <string name="channel_verified_drives_name">New verified drives</string>
+    <string name="channel_verified_drives_desc">Alerts when campus drives matching your eligibility are officially verified</string>
+    <string name="profile_notify_new_drives">New verified drive alerts</string>
+    <string name="profile_notify_new_drives_desc">Notify when matching drives are verified</string>
+    <string name="notification_permission_denied">Notifications disabled. Enable them anytime in your device Settings.</string>
+</resources>
+
